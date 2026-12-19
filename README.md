@@ -190,7 +190,7 @@ BlackHoleOrbiter/
 ## Credits
 
 - Original Python simulation: Erik Jorgensen (17 December 2026)
-- Unity C# port, renderer, and GR raytrace: Susanna Jorgensen
+- Unity C# port, renderer, and GR raytrace: Erik Jorgensen (19 December 2026)
 
 ---
 
